@@ -1,0 +1,9 @@
+# Not published: design drafts, backups and local work files
+taslaklar/
+taslaklar.html
+projeler/*.backup*.html
+PLAN.md
+.claude/
+# duplicate CV copies outside assets/cv (the site links assets/cv/)
+assets/*.pdf
+NOTLAR.md
