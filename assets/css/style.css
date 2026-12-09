@@ -793,3 +793,25 @@ html.pf-in body { animation: pf-fade .35s var(--ease) both; }
 
 .about-text p + p { margin-top: 12px; }
 
+
+/* ---------- ana sayfa: diğer projeler (küçük, bitmiş araçlar) ---------- */
+.others { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.other { display: grid; grid-template-columns: 200px minmax(0, 1fr); gap: 16px; padding: 14px; border-radius: 12px; background: var(--bg-2); border: 1px solid transparent; transition: border-color .25s; }
+.other:hover { border-color: var(--line-2); }
+.other-img { display: block; border-radius: 8px; overflow: hidden; background: #f4f5f7; align-self: start; }
+.other-img img { width: 100%; aspect-ratio: 16 / 11; object-fit: cover; object-position: top left; }
+.other-body { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.other-top { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.other-top b { font-size: 16px; }
+.other-top .status { font-size: 10px; padding: 3px 8px; }
+.other p { margin: 0; font-size: 13.5px; color: var(--muted); }
+.other small { font-size: 12px; color: var(--dim); }
+.other-links { display: flex; gap: 6px; margin-top: 4px; }
+.other-links a { font-size: 12.5px; font-weight: 600; padding: 5px 10px; border-radius: 6px; background: var(--bg-3); color: var(--text); text-decoration: none; }
+.other-links a:hover { background: #242833; }
+@media (max-width: 900px) { .others { grid-template-columns: 1fr; } }
+@media (max-width: 520px) { .other { grid-template-columns: 1fr; } }
+
+/* the longer role line wraps under the name on mid-size screens; show it only where it fits */
+@media (max-width: 1180px) { .brand small { display: none; } }
+
