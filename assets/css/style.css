@@ -827,3 +827,13 @@ html.pf-in body { animation: pf-fade .35s var(--ease) both; }
 .other-links { margin-top: 6px; }
 .other-links a { font-size: 12px; padding: 4px 9px; }
 @media (max-width: 520px) { .other { grid-template-columns: 88px minmax(0, 1fr); align-items: start; } }
+
+/* diğer projeler: kartın tamamı tıklanır (başlık bağlantısı kartı kaplar), alttaki bağlantılar üstte kalır */
+.other { position: relative; cursor: pointer; }
+.other-main { font-size: 15px; font-weight: 700; color: var(--text); text-decoration: none; }
+.other-main::after { content: ""; position: absolute; inset: 0; border-radius: inherit; }
+.other:hover .other-main { text-decoration: underline; }
+.other-links a { position: relative; z-index: 1; }
+/* eğitim: sertifika doğrulama bağlantısı */
+.edu-link { grid-column: 1 / -1; justify-self: start; margin-top: 6px; font-size: 12px; font-weight: 600; color: var(--text); text-decoration: none; padding: 3px 9px; border-radius: 6px; background: var(--bg-3); }
+.edu-link:hover { background: #242833; }
